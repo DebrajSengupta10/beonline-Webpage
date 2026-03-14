@@ -1,0 +1,37 @@
+.bo-tech,
+.bo-tools{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:25px;
+}
+
+.bo-tech-card,
+.bo-tool-card{
+  width:180px;
+  height:90px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#fff;
+  border-radius:10px;
+  border:1px solid #eee;
+  transition:0.3s;
+}
+
+.bo-tech-card img,
+.bo-tool-card img{
+  max-width:120px;
+  max-height:40px;
+  object-fit:contain;
+}
+
+.bo-tech-card:hover,
+.bo-tool-card:hover{
+  transform:translateY(-4px);
+  box-shadow:0 8px 18px rgba(0,0,0,0.1);
+}
+
+.bo-title{
+    text-align: center;
+}

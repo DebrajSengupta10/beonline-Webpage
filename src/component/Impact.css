@@ -1,0 +1,38 @@
+.bo-impact-section {
+  width: 100%;
+  padding: 80px 0;
+  background: #fff;
+  text-align: center;
+}
+
+.bo-impact-container {
+  width: 85%;
+  margin: auto;
+}
+
+.bo-impact {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.bo-impact-card {
+  padding: 30px;
+  background: #c7cedf;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.bo-impact-card h1 {
+  font-size: 42px;
+  color: #ffb400;
+  margin-bottom: 10px;
+  font-weight: 800;
+}
+
+.bo-impact-card p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}

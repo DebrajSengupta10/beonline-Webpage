@@ -1,0 +1,93 @@
+.bo-hero {
+  width: 100%;
+  height: 650px;
+  background: url('./image/kaboompics-man.jpg') center/cover no-repeat;
+  position: relative;
+  margin-top: 90px;
+}
+
+
+.bo-hero-overlayer {
+  /* width: 100%; */
+  height: 100%;
+  background: rgba(0,0,0,0.45);
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  padding: 0 5%;
+}
+
+.bo-hero-contant {
+  max-width: 600px;
+  color: wheat;
+}
+
+.bo-hero-content h4 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.bo-hero-content h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.bo-hero-content p {
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+.bo-hero-btn {
+  background: #ffb400;
+  border: none;
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #000;
+}
+
+@media (max-width: 600px) {
+
+  .bo-hero {
+    height: 500px;
+    margin-top: 70px;
+    background-position: center;
+  }
+
+  .bo-hero-overlayer {
+    padding: 0 20px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .bo-hero-contant {
+    max-width: 100%;
+  }
+
+  .bo-hero-content h4 {
+    font-size: 16px;
+  }
+
+  .bo-hero-content h1 {
+    font-size: 30px;
+    line-height: 1.3;
+  }
+
+  .bo-hero-content p {
+    font-size: 14px;
+  }
+
+  .bo-hero-btn {
+    padding: 12px 22px;
+    font-size: 14px;
+  }
+
+}

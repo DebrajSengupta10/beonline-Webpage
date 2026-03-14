@@ -1,0 +1,94 @@
+.bo-services-section {
+  /* width: 100%; */
+  padding: 80px 5%;
+  background: #f7f7f7;
+}
+
+.bo-section-title{
+  text-align: center;
+}
+
+.bo-services {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+
+
+.bo-service-card {
+  flex: 0 0 calc(30% - 40px);
+  padding: 30px;
+  border-radius: 8px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.bo-service-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.bo-service-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+
+
+.yellow-card {
+  background: #ffb400;
+  color: #000;
+}
+
+.blue-card {
+  background: #1e3a8a;
+  color: #fff;
+}
+
+.white-card {
+  background: #ffffff;
+  color: #000;
+}
+
+
+.bo-learn-more {
+  text-decoration: none;
+  font-weight: 600;
+  color: inherit;
+}
+
+
+
+.bo-service-card:hover {
+  transform: translateY(-6px);
+}
+
+@media (max-width: 600px) {
+
+  .bo-services {
+    justify-content: center;
+  }
+
+  .bo-service-card {
+    flex: 0 0 100%;
+  }
+
+  .bo-service-card h3 {
+    font-size: 20px;
+  }
+
+  .bo-service-card p {
+    font-size: 14px;
+  }
+
+  .bo-services-section {
+    padding: 60px 20px;
+  }
+
+}
+
+
+

@@ -1,0 +1,40 @@
+.bo-testimonials-section {
+  width: 100%;
+  padding: 80px 0;
+  background: #fff;
+  text-align: center;
+}
+
+.bo-testimonials-grid {
+  width: 90%;
+  margin: 40px auto 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.bo-testimonial-card {
+  background: #949fb9;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: left;
+}
+
+.bo-testimonial-text {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.bo-client-name {
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 3px;
+}
+
+.bo-client-role {
+  font-size: 14px;
+  color: #666;
+}
